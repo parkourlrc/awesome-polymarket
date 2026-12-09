@@ -100,6 +100,9 @@
 - 分析与可视化示例（社区）
   - DominiqueBuob/polymarket_analysis_v1：https://github.com/DominiqueBuob/polymarket_analysis_v1
   - PaulieB14/polymarket-subgraph-analytics：https://github.com/PaulieB14/polymarket-subgraph-analytics
+- PolyLens（钱包审计、FIFO 税务导出与 MCP）— xujie19975555-eng/polylens
+  - 仓库：https://github.com/xujie19975555-eng/polylens
+  - 说明：MIT 开源 Polymarket 钱包盈亏/手续费审计、大额交易追踪、2026 FIFO 税务 CSV 导出及 11 工具 MCP 服务器。
 
 ## 子图（Subgraph）与索引
 - 官方子图（文档入口）
