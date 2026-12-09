@@ -7,6 +7,7 @@
 > 更新时间：2026-01-05。仅收录开源仓库；每项均附官方/仓库链接与简要说明。
 
 ## 目录
+- 推广 / Promotion
 - 官方 SDK 与客户端
 - 实时数据与数据接口
 - 做市与交易机器人
@@ -19,6 +20,16 @@
 - 贡献指南
 
 ---
+
+## 推广 / Promotion
+
+> 本段为推广内容，不影响清单的收录标准。 / Promotional content. It does not affect the list's inclusion criteria.
+
+**中文**：[bestapi.fugue.pro](https://bestapi.fugue.pro) 是 AI API 中转站，服务方主打稳定、安全和低价，提供主流模型的统一接口，按量计费。
+
+**English**: [bestapi.fugue.pro](https://bestapi.fugue.pro) is an AI API relay. The operator advertises it as stable, secure, and low-cost, with a unified endpoint for common models and usage-based billing.
+
+> 第三方服务，请自行确认可用性、密钥处理方式和计费规则。 / Third-party service. Check availability, key handling, and billing terms before use.
 
 ## 官方 SDK 与客户端
 - TypeScript CLOB 客户端 — Polymarket/clob-client
