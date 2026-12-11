@@ -89,6 +89,9 @@
 - AI 市场建议器（社区）— lorine93s/polymarket-ai-market-suggestor
   - 仓库：https://github.com/lorine93s/polymarket-ai-market-suggestor
   - 说明：结合新闻与情绪生成市场建议。
+- Slay Money agent kit（Slay 官方）— krn-gill/slay-predict-agent-kit
+  - 仓库：https://github.com/krn-gill/slay-predict-agent-kit
+  - 说明：MIT 许可的 Agent Skill、MCP 客户端配置与示例，让 AI Agent 通过 Slay 的远程 MCP 服务器搜索、报价并交易 Polymarket 市场；同一事件也在 Hyperliquid HIP-4 上市时，比较两个订单簿并路由到更优成交价，提供 $1,000 练习资金。
 
 ## 数据抓取与分析工具
 - poly_data（社区）— 数据抓取/结构化流水线
