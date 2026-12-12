@@ -89,6 +89,9 @@
 - AI 市场建议器（社区）— lorine93s/polymarket-ai-market-suggestor
   - 仓库：https://github.com/lorine93s/polymarket-ai-market-suggestor
   - 说明：结合新闻与情绪生成市场建议。
+- Fera Terra MCP Server（社区，FeraTerra/mcp-server-feraterra）
+  - 仓库：https://github.com/FeraTerra/mcp-server-feraterra
+  - 说明：MIT 开源的 19 工具 Polymarket 与 Hyperliquid MCP 服务器，支持 `@username` 与 `0x` 钱包逆向选择审计、基于实时 L2 深度与跟随延迟的巨鲸跟单模拟及本地 C++23 L3 FIFO 回测。
 
 ## 数据抓取与分析工具
 - poly_data（社区）— 数据抓取/结构化流水线
