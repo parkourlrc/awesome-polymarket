@@ -89,6 +89,9 @@
 - AI 市场建议器（社区）— lorine93s/polymarket-ai-market-suggestor
   - 仓库：https://github.com/lorine93s/polymarket-ai-market-suggestor
   - 说明：结合新闻与情绪生成市场建议。
+- PolyOdds AI（AI 概率研究估算，公开评分与纸面交易记录）— [PolyOdds AI](https://www.polyoddsai.com)
+  - 网站：https://www.polyoddsai.com
+  - 说明：AI research estimates on Polymarket markets, graded publicly（AI 概率研究估算，公开评分与纸面交易记录）。
 
 ## 数据抓取与分析工具
 - poly_data（社区）— 数据抓取/结构化流水线
